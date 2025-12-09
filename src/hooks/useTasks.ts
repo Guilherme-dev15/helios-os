@@ -43,7 +43,6 @@ export function useTasks(userId: string | undefined, projectId: string | undefin
             const dateB = b.createdAt?.seconds || 0;
             return dateB - dateA;
           });
-
         setTasks(filteredTasks);
         setLoading(false);
       }, (error) => {
